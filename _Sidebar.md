@@ -1,7 +1,9 @@
 # 1. Présentation 
 
 * [Cahier des charges](https://github.com/noellekh/TFE_FullPatate/blob/main/Documents/CDC_FullPatate.pdf)
-* [[Intéraction avec le client]]
+* [[Outils]]
+* [[Interactions avec le client]]
+
 
 # 2. Backlog
 
@@ -29,3 +31,4 @@
 # 6. Sécurité
 
 # 7. Etat d'avancement
+* [[Janvier 2022]]
