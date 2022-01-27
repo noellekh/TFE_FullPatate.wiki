@@ -6,6 +6,6 @@
 * Cahier des charges
 * initialisation du git et wiki
 * Trello et Clockify
-* Rédaction des US
+
 
 </details
